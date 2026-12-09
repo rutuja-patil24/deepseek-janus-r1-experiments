@@ -49,4 +49,3 @@ Runs the distilled R1 model with a system prompt and shows its reasoning (the te
 
 Open a notebook in Google Colab and choose a GPU runtime (**Runtime → Change runtime type**). The Janus notebooks clone the official [DeepSeek Janus](https://github.com/deepseek-ai/Janus) repository and download the model weights from Hugging Face. Janus-Pro-7B needs a high-memory GPU.
 
-Completed for CMPE 258 (Deep Learning), MS Software Engineering, San José State University (Spring 2025).
